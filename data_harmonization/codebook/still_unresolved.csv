@@ -1,0 +1,5 @@
+study/source,unresolved issue,handling
+1053_stillman,Five online experiments do not establish one defensible study country.,country_code remains blank.
+1051_lane,Study site is a cross-border Sweden–Denmark ferry route.,country_code remains blank; Country_Mapping documents the route.
+1104_beyer,"Converted RDS lost transaction time, while treatment is determined by exact within-day slot.",Study included; treatment_detail_code/intervention_active_code/treatment_group_code remain blank until time is re-exported correctly.
+102_Roe,No row-level raw data supplied.,Not included.

@@ -1,0 +1,21 @@
+study,paper/source,area,resolution,confidence
+70_lohmann,070_lohmann.pdf,Treatment and phase,Decoded treatment cafeterias vs controls; baseline vs post-label period; documented food categories.,High
+1046_sasaki,46_Sasaki_2024.pdf,Treatment timing,Corrected intervention_active_code so treatment-assigned observations in Round 0 remain pre-treatment; decoded Nudge A/B subgroups and rounds.,High
+1046_sasaki,46_Sasaki_2024.pdf,Income,Recovered income category 8 = ¥15–20 million from published Table 1.,High
+10_brunner,010_brunner.pdf,Treatment,Collapsed duplicate/raw treatment indicators to reference/control vs carbon-label phase.,High
+1013_lemken,13_Lemken_2024.pdf,Treatment phases,"Mapped 1=reference, 2=forced active choice, 3=default nudge; confirmed portion quantity is grams.",High
+1013_lemken,13_Lemken_2024.pdf,Gender,"Mapped source 1=female, 0=male, 2=other using published sex distribution and source counts.",High
+1053_stillman,53_Stillman.pdf + supplied replication R code,Treatment designs,Replaced cryptic per-study condition numbers with a unified semantic 12-level label-design code.,High
+1004_zhang,4_Zhang.pdf,Treatment and age,Filled previously missing default assignment (meat vs plant-based) and standardized age bands.,High
+93_plamondon,093_plamondon.pdf,Treatment,"Identified all four TX groups: control, GHG score, nutrition score, eco-efficiency score by matching published treatment effects.",High
+93_plamondon,093_plamondon.pdf,Demographics,"Resolved sex, education, and family-income code meanings using published descriptive counts.",High
+1077_schaufele,77_Schäufele-Elbers_2024.pdf,Treatment weeks,"Filled all 21 daily observations into 7-day baseline, sustainability-nudge, and factual-awareness-nudge phases.",High
+1082_marcone,102_Marcone_2023.pdf,Treatment and measurement,Mapped control vs PHP; identified A/B as serving stations (not locations); converted total meatWeight kg to total_meat_weight_g; decoded meat type.,High
+3_antonschmidt,003_antonschmidt.pdf,Survey structure and treatment phase,"Resolved 7-day baseline/test design, demographics, 20 sustainable-food attitude items and 3 communication-attention items.",High
+1051_lane,https://doi.org/10.1002/nvsm.1870,Design / treatment,Paper confirms two consecutive weeks in May 2022: Week 1 price/name only; Week 2 identical menu/prices plus carbon labels.,High
+1051_lane,https://doi.org/10.1002/nvsm.1870,Food categories / outcome,"Paper confirms 19 meals: 4 seafood, 3 vegetarian, 12 meat; sales retained as item-day aggregates.",High
+1083_Soregaroli,https://doi.org/10.1016/j.foodpol.2023.102523,Design / sample,"Paper confirms northern-Italy restaurant and 1,737 orders: 1,200 regular-customer orders plus 537 occasional-customer orders.",High
+1083_Soregaroli,https://doi.org/10.1016/j.foodpol.2023.102523,Treatment / outcome,"Carbon label applied to the lowest-emission dish in each food category; customer type, label presence, meal period and order size harmonized.",High
+1104_beyer,https://doi.org/10.1111/1475-679X.12505,Treatment design,"Paper defines NoInfo, CO2Neutral, CO2ColorCoded, BudgetColorCoded, and MoneyColorCoded; treatment alternates within day by slot.",High
+1104_beyer,https://raw.githubusercontent.com/trr266/carbonfood/main/code/R/prepare_exp_samples.R,Sample construction,"Authors filter to main dishes, exclude original day 9, assign treatment from transaction minute vs switch time, and compute dish CO2e using dish intensity plus a median-intensity side-dish approximation.",High
+1104_beyer,https://raw.githubusercontent.com/trr266/carbonfood/main/data/experiment/dish_plan.csv,Food/CO2 mapping,Public dish plan resolves meat/fish status and grams CO2e per 100g by experimental day and dish.,High

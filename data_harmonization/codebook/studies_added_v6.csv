@@ -1,0 +1,6 @@
+study_code,study,rows_added,data included,mapping confidence,notes
+11,1014_fatemi,26,13 baseline + 13 post-intervention daily food-waste aggregates,High,"Food waste, meals served, CO2e and cost read from source workbook; paper confirms 13-day pre/post design."
+12,1085_guedes,572,198 meal-sales aggregates + 374 intervention-week questionnaires,High,"Food category, phase, age, gender and liking are directly labelled in supplied clean CSVs."
+13,112_soma,264,Respondent-level campaign assignments and baseline demographics,High,"Campaign, gender, education, income and household size mapped from supplied coding workbook."
+14,145_reinholds,20,10 intervention days × 2 ordering routes,High,Condition schedule and Green/Meals ordering routes confirmed in paper and supplied Dataset 1.
+15,40_gravert,30,Pre-intervention and randomized menu-condition weekly sales by food category,High,Meat/fish/vegetarian counts and randomized meat-menu vs vegetarian-menu structure are explicit in source and paper.
