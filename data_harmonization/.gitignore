@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+data/
+raw/
+*.xlsx
+*.xls
+*.sav
+*.rds
+*.dta
