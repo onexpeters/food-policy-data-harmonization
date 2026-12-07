@@ -1,0 +1,11 @@
+{
+  "reference_filename": "food_master_dataset_v12_28studies_complete.xlsx",
+  "reference_sha256": "1c480a2221f3b1515329c5dd271474a58ff74137a974cf935a6407cdffd5e1c4",
+  "expected_rows": 240985,
+  "expected_studies": 28,
+  "expected_columns": 56,
+  "recovered_registered_harmonizers": [
+    "3_antonschmidt"
+  ],
+  "status": "partial source recovery; full raw-to-V12 reproduction not demonstrated"
+}
