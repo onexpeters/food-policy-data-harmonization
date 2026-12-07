@@ -1,0 +1,401 @@
+feature,study,code,meaning,note
+Q_demos_race source code,1096_berke,1,White/Caucasian,Converted to separate race_* binary columns.
+Q_demos_race source code,1096_berke,2,Black/African American,Converted to separate race_* binary columns.
+Q_demos_race source code,1096_berke,3,American Indian/Native American or Alaska Native,Converted to separate race_* binary columns.
+Q_demos_race source code,1096_berke,4,Asian,Converted to separate race_* binary columns.
+Q_demos_race source code,1096_berke,5,Native Hawaiian/Other Pacific Islander,Converted to separate race_* binary columns.
+Q_demos_race source code,1096_berke,6,Other,Converted to separate race_* binary columns.
+age_band_code,1004_zhang,1,Under 18,
+age_band_code,1004_zhang,2,18–24,
+age_band_code,1004_zhang,3,25–34,
+age_band_code,1004_zhang,4,35–44,
+age_band_code,1004_zhang,5,45–54,
+age_band_code,1004_zhang,6,55–64,
+age_band_code,1004_zhang,7,65–74,
+currency_code,ALL,392,JPY,ISO 4217 numeric code
+currency_code,ALL,826,GBP,ISO 4217 numeric code
+diet_code,ALL,1,omnivore/meat eater,
+diet_code,ALL,2,flexitarian/mixed,
+diet_code,ALL,3,pescatarian,
+diet_code,ALL,4,vegetarian,
+diet_code,ALL,5,vegan,
+diet_code,ALL,6,other special diet,
+education_code,1013_lemken,1,No qualification,Translated from supplied German codebook.
+education_code,1013_lemken,2,Hauptschulabschluss (ESA),Translated from supplied German codebook.
+education_code,1013_lemken,3,Mittlerer Schulabschluss (MSA),Translated from supplied German codebook.
+education_code,1013_lemken,4,Fachhochschulreife / Abitur,Translated from supplied German codebook.
+education_code,1013_lemken,5,Completed vocational training/apprenticeship,Translated from supplied German codebook.
+education_code,1013_lemken,6,University / higher-education degree,Translated from supplied German codebook.
+education_code,93_plamondon,3,high school,Matches published sample counts.
+education_code,93_plamondon,4,college,Matches published sample counts.
+education_code,93_plamondon,5,university,Matches published sample counts.
+food_choice_code,ALL,1,beef/ruminant/red meat,
+food_choice_code,ALL,2,pork,
+food_choice_code,ALL,3,poultry,
+food_choice_code,ALL,4,fish/seafood,
+food_choice_code,ALL,5,vegetarian/vegan/plant-based,
+food_choice_code,ALL,6,blended/mixed meat-plant,
+food_choice_code,ALL,7,meat type unspecified,
+food_choice_code,ALL,8,other/unclear dish,
+food_choice_detail_code,1082_marcone,1,beef,
+food_choice_detail_code,1082_marcone,2,pork,
+food_choice_detail_code,1082_marcone,3,chicken,
+food_choice_detail_code,1082_marcone,4,salmon,
+food_choice_detail_code,70_lohmann,1,vegan,
+food_choice_detail_code,70_lohmann,2,vegetarian,
+food_choice_detail_code,70_lohmann,3,fish,
+food_choice_detail_code,70_lohmann,4,poultry,
+food_choice_detail_code,70_lohmann,5,pork,
+food_choice_detail_code,70_lohmann,6,ruminant/red meat,
+food_choice_detail_code,93_plamondon,1,chicken,
+food_choice_detail_code,93_plamondon,2,beef burrito,
+gender_code,ALL,1,female,
+gender_code,ALL,2,male,
+gender_code,ALL,3,nonbinary/other,
+gender_code,ALL,4,prefer not to answer,
+hunger_value,1096_berke,1,Not hungry at all,4-point hunger scale.
+hunger_value,1096_berke,2,2,4-point hunger scale.
+hunger_value,1096_berke,3,3,4-point hunger scale.
+hunger_value,1096_berke,4,Very hungry,4-point hunger scale.
+income_code,1013_lemken,1,< €900 monthly net household income,Monthly net household income.
+income_code,1013_lemken,2,"€900–1,300",Monthly net household income.
+income_code,1013_lemken,3,"€1,300–1,500",Monthly net household income.
+income_code,1013_lemken,4,"€1,500–2,000",Monthly net household income.
+income_code,1013_lemken,5,"€2,000–2,600",Monthly net household income.
+income_code,1013_lemken,6,"€2,600–3,600",Monthly net household income.
+income_code,1013_lemken,7,"€3,600–5,000",Monthly net household income.
+income_code,1013_lemken,8,"> €5,000",Monthly net household income.
+income_code,1046_sasaki,1,< ¥2 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,2,¥2–4 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,3,¥4–6 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,4,¥6–8 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,5,¥8–10 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,6,¥10–12 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,7,¥12–15 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,8,¥15–20 million,Recovered from published Table 1; fills missing category in source variable definition.
+income_code,1046_sasaki,9,> ¥20 million,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,10,Unknown,"Annual household income, from variable_definition.xlsx."
+income_code,1046_sasaki,11,No answer,"Annual household income, from variable_definition.xlsx."
+income_code,1096_berke,1,"< $25,000",Annual household income before taxes.
+income_code,1096_berke,2,"$25,000–49,999",Annual household income before taxes.
+income_code,1096_berke,3,"$50,000–74,999",Annual household income before taxes.
+income_code,1096_berke,4,"$75,000–99,999",Annual household income before taxes.
+income_code,1096_berke,5,"$100,000–149,999",Annual household income before taxes.
+income_code,1096_berke,6,"$150,000+",Annual household income before taxes.
+income_code,1096_berke,7,Prefer not to say,Annual household income before taxes.
+income_code,93_plamondon,1,"CA$0–19,999",Matches published Table 2 categories/counts.
+income_code,93_plamondon,2,"CA$20,000–39,999",Matches published Table 2 categories/counts.
+income_code,93_plamondon,3,"CA$40,000–59,999",Matches published Table 2 categories/counts.
+income_code,93_plamondon,4,"CA$60,000–79,999",Matches published Table 2 categories/counts.
+income_code,93_plamondon,5,"CA$80,000–99,999",Matches published Table 2 categories/counts.
+income_code,93_plamondon,6,"CA$100,000 or more",Matches published Table 2 categories/counts.
+income_code,93_plamondon,99,no response,Matches published Table 2 categories/counts.
+intervention_active_code,ALL,0,intervention not active / baseline / control exposure,
+intervention_active_code,ALL,1,intervention active,
+location_code,10_brunner,1,1,Source-specific site/location.
+location_code,70_lohmann,1,A,Source-specific site/location.
+location_code,70_lohmann,2,B,Source-specific site/location.
+location_code,70_lohmann,3,C,Source-specific site/location.
+location_code,70_lohmann,4,D,Source-specific site/location.
+location_code,70_lohmann,5,E,Source-specific site/location.
+serving_station_code,1082_marcone,1,serving station A,Not a geographic location.
+serving_station_code,1082_marcone,2,serving station B,Not a geographic location.
+study_code,ALL,1,70_lohmann,
+study_code,ALL,2,1046_sasaki,
+study_code,ALL,3,10_brunner,
+study_code,ALL,4,1013_lemken,
+study_code,ALL,5,1053_stillman,
+study_code,ALL,6,1096_berke,
+study_code,ALL,7,1004_zhang,
+study_code,ALL,8,93_plamondon,
+study_code,ALL,9,1077_schaufele,
+study_code,ALL,10,1082_marcone,
+study_phase_code,1013_lemken,1,reference phase,
+study_phase_code,1013_lemken,2,forced active choice,
+study_phase_code,1013_lemken,3,default nudge,
+study_phase_code,1046_sasaki,0,pretreatment / Round 0,
+study_phase_code,1046_sasaki,1,Round 1 / first treatment period,
+study_phase_code,1046_sasaki,2,Round 2-1 / immediate second-treatment period,
+study_phase_code,1046_sasaki,3,Round 2-2 / later second-treatment period,
+study_phase_code,1077_schaufele,1,baseline week,Paper documents three consecutive 7-day phases; applied to all 21 daily observations.
+study_phase_code,1077_schaufele,2,sustainability-nudge week,Paper documents three consecutive 7-day phases; applied to all 21 daily observations.
+study_phase_code,1077_schaufele,3,factual-awareness-nudge week,Paper documents three consecutive 7-day phases; applied to all 21 daily observations.
+study_phase_code,70_lohmann,1,baseline/pre-label period,
+study_phase_code,70_lohmann,2,intervention/post-label period,
+treatment_detail_code,1004_zhang,1,meat-default group,
+treatment_detail_code,1004_zhang,2,plant-based/vegetarian-default group,
+treatment_detail_code,1013_lemken,1,reference phase,
+treatment_detail_code,1013_lemken,2,forced active choice,
+treatment_detail_code,1013_lemken,3,default nudge,
+treatment_detail_code,1046_sasaki,1,control,
+treatment_detail_code,1046_sasaki,2,Nudge A: general loss-framed health-benefit information,
+treatment_detail_code,1046_sasaki,3,Nudge B: personalized message — less-than-average prior vegetable purchasing,
+treatment_detail_code,1046_sasaki,4,Nudge B: personalized message — around-average prior vegetable purchasing,
+treatment_detail_code,1046_sasaki,5,Nudge B: personalized message — more-than-average prior vegetable purchasing,
+treatment_detail_code,1053_stillman,1,control,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,2,single-icon (globe),"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,3,numeric CO2 information only,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,4,single-icon + numeric CO2,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,5,numeric CO2 + car-mile translation,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,6,multi-icon traffic-light/stoplight,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,7,multi-icon traffic-light + numeric CO2,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,8,multi-icon gold/silver/bronze,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,9,multi-icon original green/grey/black,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,10,multi-icon fill-white,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,11,multi-icon fill-black,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1053_stillman,12,single sustainable-footprint icon,"Unified semantic code across the five experiments, resolved using the published paper and supplied replication R code."
+treatment_detail_code,1077_schaufele,1,baseline/control week,
+treatment_detail_code,1077_schaufele,2,sustainability nudge,
+treatment_detail_code,1077_schaufele,3,factual-awareness nudge,
+treatment_detail_code,1082_marcone,1,control,
+treatment_detail_code,1082_marcone,2,plant-forward healthy plate (PHP) intervention,
+treatment_detail_code,1096_berke,1,vegetarian/vegan labels shown,
+treatment_detail_code,1096_berke,2,labels not shown,
+treatment_detail_code,10_brunner,1,reference/control phase,
+treatment_detail_code,10_brunner,2,carbon-label phase,
+treatment_detail_code,70_lohmann,1,treatment cafeteria,Three treatment cafeterias vs two controls; label exposure also depends on study_phase_code.
+treatment_detail_code,70_lohmann,2,control cafeteria,Three treatment cafeterias vs two controls; label exposure also depends on study_phase_code.
+treatment_detail_code,93_plamondon,1,control / no score,Mapped from raw TX groups using published group effects and sample allocation.
+treatment_detail_code,93_plamondon,2,GHG score,Mapped from raw TX groups using published group effects and sample allocation.
+treatment_detail_code,93_plamondon,3,nutritional-quality score,Mapped from raw TX groups using published group effects and sample allocation.
+treatment_detail_code,93_plamondon,4,eco-efficiency score,Mapped from raw TX groups using published group effects and sample allocation.
+treatment_group_code,ALL,0,control/reference/unlabeled,
+treatment_group_code,ALL,1,treatment/labeled,
+unit_type_code,ALL,1,choice/transaction,
+unit_type_code,ALL,2,respondent record,
+unit_type_code,ALL,3,aggregate site/day,
+unit_type_code,ALL,4,other observation,
+study_code,ALL,11,1014_fatemi,Fatemi et al. campus-canteen food-waste study.
+study_code,ALL,12,1085_guedes,Guedes et al. plant-based eating intervention.
+study_code,ALL,13,112_soma,Soma et al. Toronto household food-waste campaign study.
+study_code,ALL,14,145_reinholds,Reinholdsson et al. MAX Burgers nudging study.
+study_code,ALL,15,40_gravert,Gravert & Kurz menu-framing field experiment.
+currency_code,ALL,364,IRR,Iranian rial (ISO 4217 numeric code).
+meal_period_code,ALL,1,lunch,
+meal_period_code,ALL,2,dinner,
+meal_period_code,ALL,3,snack,
+race_code,ALL,1,White / Caucasian,
+race_code,ALL,2,Black / African American,
+race_code,ALL,3,American Indian / Alaska Native / Indigenous,
+race_code,ALL,4,Asian,
+race_code,ALL,5,Native Hawaiian / Pacific Islander,
+race_code,ALL,6,Other,
+race_code,ALL,7,Multiple races selected,Derived when more than one source race indicator was selected.
+treatment_detail_code,1014_fatemi,1,baseline food-waste measurement,13-day pre-intervention measurement.
+treatment_detail_code,1014_fatemi,2,post-intervention food-waste measurement,After student/staff educational and operational intervention.
+study_phase_code,1014_fatemi,1,baseline,
+study_phase_code,1014_fatemi,2,post-intervention remeasurement,
+treatment_detail_code,1085_guedes,1,pre-intervention,3-week baseline period.
+treatment_detail_code,1085_guedes,2,plant-based intervention,1-week intervention.
+treatment_detail_code,1085_guedes,3,post-intervention follow-up,3-week follow-up.
+study_phase_code,1085_guedes,1,baseline,
+study_phase_code,1085_guedes,2,intervention,
+study_phase_code,1085_guedes,3,follow-up,
+treatment_detail_code,112_soma,1,control,
+treatment_detail_code,112_soma,2,information campaign,
+treatment_detail_code,112_soma,3,game-based campaign,
+treatment_detail_code,112_soma,4,community/communication campaign,Source campaign label = Comm.
+education_code,112_soma,1,Less than primary school,Source code A.
+education_code,112_soma,2,Primary school,Source code B.
+education_code,112_soma,3,Secondary/high-school diploma or equivalent,Source code C.
+education_code,112_soma,4,"Postsecondary certificate, diploma or degree",Source code D.
+income_code,112_soma,1,"Less than $20,000",Source code A.
+income_code,112_soma,2,"$20,000–$39,999",Source code B.
+income_code,112_soma,3,"$40,000–$59,999",Source code C.
+income_code,112_soma,4,"$60,000–$79,999",Source code D.
+income_code,112_soma,5,"$80,000–$99,999",Source code E.
+income_code,112_soma,6,"$100,000–$149,999",Source code F.
+income_code,112_soma,7,"More than $150,000",Source code G.
+treatment_detail_code,145_reinholds,2,descriptive social-norm nudge,'Many here choose green!'
+treatment_detail_code,145_reinholds,3,warm-glow nudge,'The green option feels good!'
+treatment_detail_code,145_reinholds,4,hedonic nudge,'The green option tastes good!'
+treatment_detail_code,145_reinholds,5,control day,
+treatment_detail_code,145_reinholds,6,position nudge,Green category moved to first menu position.
+location_code,145_reinholds,1,Green menu-category route,Express-station vegetarian purchase through Green category.
+location_code,145_reinholds,2,Meals menu-category route,Express-station vegetarian purchase through Meals category.
+study_phase_code,145_reinholds,2,intervention period,Ten intervention weekdays in supplied Dataset 1.
+treatment_detail_code,40_gravert,1,pre-intervention/original menu,
+treatment_detail_code,40_gravert,2,meat-and-fish menu,Vegetarian option available on request; reference menu during randomized intervention.
+treatment_detail_code,40_gravert,3,vegetarian-and-fish menu,Meat option available on request; treatment menu.
+study_phase_code,40_gravert,1,pre-intervention,Four weekly sales observations.
+study_phase_code,40_gravert,2,randomized intervention,Three intervention weeks.
+country_code,ALL,124,Canada,ISO 3166-1 numeric code.
+country_code,ALL,276,Germany,ISO 3166-1 numeric code.
+country_code,ALL,364,Iran,ISO 3166-1 numeric code.
+country_code,ALL,380,Italy,ISO 3166-1 numeric code.
+country_code,ALL,392,Japan,ISO 3166-1 numeric code.
+country_code,ALL,620,Portugal,ISO 3166-1 numeric code.
+country_code,ALL,752,Sweden,ISO 3166-1 numeric code.
+country_code,ALL,826,United Kingdom,ISO 3166-1 numeric code.
+country_code,ALL,840,United States,ISO 3166-1 numeric code.
+study_code,ALL,16,1005_lohmann,UK online food-delivery randomized controlled trial.
+study_code,ALL,17,1028_dannenberg,"University of Kassel voucher-choice experiment, Germany."
+study_code,ALL,18,1070_taillie,US naturalistic online grocery experiment.
+treatment_detail_code,1005_lohmann,1,control / business as usual,
+treatment_detail_code,1005_lohmann,2,meat tax,Sign-posted meat tax.
+treatment_detail_code,1005_lohmann,3,carbon-footprint labels,
+treatment_detail_code,1005_lohmann,4,menu repositioning,Lowest-carbon restaurants/dishes presented first.
+treatment_detail_code,1028_dannenberg,1,private,Reference: private choice without norm message.
+treatment_detail_code,1028_dannenberg,2,private + LowVeg norm,
+treatment_detail_code,1028_dannenberg,3,private + HighVeg norm,
+treatment_detail_code,1028_dannenberg,4,public,Choice observable/public.
+treatment_detail_code,1028_dannenberg,5,public + LowVeg norm,
+treatment_detail_code,1028_dannenberg,6,public + HighVeg norm,
+treatment_detail_code,1070_taillie,1,control,No warning label or tax.
+treatment_detail_code,1070_taillie,2,warning labels,Health and environmental warning labels.
+treatment_detail_code,1070_taillie,3,30% red-meat tax,
+treatment_detail_code,1070_taillie,4,warning labels + tax,Combined intervention.
+study_code,ALL,19,55_kaiser,Germany; financial reward for vegetarian lunches.
+study_code,ALL,20,99_reinders,Netherlands; restaurant menu-engineering experiment.
+study_code,ALL,21,100_reinders,Netherlands; four out-of-home portioning studies.
+study_code,ALL,22,1024_reinders,Netherlands; chef's-menu default experiment.
+study_code,ALL,23,123_vanherpen,Netherlands; five doggy-bag experiments.
+study_code,ALL,24,148_lange,Belgium; prosocial incentives for vegetarian pasta choices.
+country_code,ALL,56,Belgium,ISO 3166-1 numeric code 056.
+country_code,ALL,528,Netherlands,ISO 3166-1 numeric code.
+treatment_detail_code,55_kaiser,1,control,No financial reward.
+treatment_detail_code,55_kaiser,2,financial reward,€2 reward for vegetarian cafeteria lunch during intervention.
+treatment_detail_code,99_reinders,1,control,
+treatment_detail_code,99_reinders,2,more vegetables + less meat/fish,
+treatment_detail_code,99_reinders,3,more vegetables,
+treatment_detail_code,99_reinders,4,less meat/fish,
+study_phase_code,100_reinders,1,Study 1: à-la-carte restaurant,
+study_phase_code,100_reinders,2,Study 2: company canteens,
+study_phase_code,100_reinders,3,Study 3: self-service restaurant,
+study_phase_code,100_reinders,4,Study 4: buffet restaurant,
+treatment_detail_code,100_reinders,1,control condition,
+treatment_detail_code,100_reinders,2,portioning intervention,Reduced meat / increased vegetables.
+treatment_detail_code,1024_reinders,1,current situation,
+treatment_detail_code,1024_reinders,2,default meat,
+treatment_detail_code,1024_reinders,3,default vegetarian,
+treatment_detail_code,1024_reinders,4,default vegetarian + ease,
+treatment_detail_code,1024_reinders,5,default vegetarian + price,
+study_phase_code,123_vanherpen,1,Doggy-bag experiment 1,
+study_phase_code,123_vanherpen,2,Doggy-bag experiment 2,
+study_phase_code,123_vanherpen,3,Doggy-bag experiment 3,
+study_phase_code,123_vanherpen,4,Doggy-bag experiment 4,
+study_phase_code,123_vanherpen,5,Doggy-bag experiment 5,
+treatment_detail_code,148_lange,1,baseline,No poster.
+treatment_detail_code,148_lange,2,control poster,
+treatment_detail_code,148_lange,3,money-donation incentive,
+treatment_detail_code,148_lange,4,tree-donation incentive,
+study_code,ALL,25,3_antonschmidt,Spain; hotel food-waste communication intervention.
+country_code,ALL,724,Spain,ISO 3166-1 numeric code.
+origin_country_code,3_antonschmidt,276,Germany,Respondent origin.
+origin_country_code,3_antonschmidt,528,Netherlands,Respondent origin.
+origin_country_code,3_antonschmidt,752,Sweden,Respondent origin.
+origin_country_code,3_antonschmidt,826,United Kingdom,Respondent origin.
+origin_country_code,3_antonschmidt,999,Other,Other country of origin.
+treatment_detail_code,3_antonschmidt,1,baseline / ex-ante survey,Before communication-tool intervention.
+treatment_detail_code,3_antonschmidt,2,test / ex-post survey,After communication-tool intervention.
+study_phase_code,3_antonschmidt,1,baseline phase,
+study_phase_code,3_antonschmidt,2,test phase,
+education_code,3_antonschmidt,1,compulsory school degree,
+education_code,3_antonschmidt,2,completed apprenticeship,
+education_code,3_antonschmidt,3,high school degree,
+education_code,3_antonschmidt,4,university degree,
+study_code,ALL,26,1051_lane,Lane et al. ferry-canteen carbon-labelling field experiment.
+study_code,ALL,27,1083_Soregaroli,Casati et al. restaurant carbon-label natural field experiment.
+treatment_detail_code,1051_lane,1,no carbon label / control week,9–15 May 2022.
+treatment_detail_code,1051_lane,2,carbon-label intervention week,16–22 May 2022.
+location_code,1051_lane,1,M/S Hamlet ferry canteen,"Helsingborg, Sweden–Helsingør, Denmark route."
+treatment_detail_code,1083_Soregaroli,1,pre-label period,Before carbon label introduction.
+treatment_detail_code,1083_Soregaroli,2,post-label period,After carbon label introduction.
+location_code,1083_Soregaroli,1,full-service restaurant in northern Italy,Paper location.
+customer_type_code,1083_Soregaroli,1,regular/repeated customer,Customer ID allows repeated orders to be tracked.
+customer_type_code,1083_Soregaroli,2,occasional customer,Occasional-customer dataset.
+carbon_label_selected_code,1083_Soregaroli,0,no carbon-labelled dish in order,
+carbon_label_selected_code,1083_Soregaroli,1,at least one carbon-labelled dish in order,
+online_order_code,1083_Soregaroli,0,order not placed online,
+online_order_code,1083_Soregaroli,1,order placed online,
+study_code,ALL,28,1104_beyer,"Beyer et al. (2024), carbon-footprint information field experiment."
+country_code,ALL,276,Germany,ISO 3166-1 numeric code.
+treatment_detail_code,1104_beyer,1,NoInfo,"No numeric carbon-footprint information; paper-defined condition, not assigned row-wise in v12 because converted time is unavailable."
+treatment_detail_code,1104_beyer,2,CO2Neutral,Raw grams CO2e per 100 g.
+treatment_detail_code,1104_beyer,3,CO2ColorCoded,Raw grams CO2e per 100 g plus traffic-light colors.
+treatment_detail_code,1104_beyer,4,MoneyColorCoded,Environmental cost in euros plus traffic-light colors.
+treatment_detail_code,1104_beyer,5,BudgetColorCoded,Share of daily food-emissions budget plus traffic-light colors.
+location_code,1104_beyer,1,large university dining facility,Studierendenwerk München Oberbayern partner site.
+serving_station_code,1104_beyer,1,red counter,Raw counter label.
+serving_station_code,1104_beyer,2,yellow counter,Raw counter label.
+customer_group_code,1104_beyer,1,student,Raw: Studierende.
+customer_group_code,1104_beyer,2,faculty/staff,Raw: Bedienstete.
+customer_group_code,1104_beyer,3,guest,Raw: Gäste.
+takeaway_code,1104_beyer,0,not takeaway,
+takeaway_code,1104_beyer,1,takeaway/to-go,
+study_phase_code,1104_beyer,1,experimental day 1,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,2,experimental day 2,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,3,experimental day 3,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,4,experimental day 4,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,5,experimental day 5,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,6,experimental day 6,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,7,experimental day 7,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,8,experimental day 8,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,10,experimental day 10,Original experimental day 9 excluded following authors’ preparation code.
+study_phase_code,1104_beyer,11,experimental day 11,Original experimental day 9 excluded following authors’ preparation code.
+food_choice_detail_code,1104_beyer,1,Apple Strudel with Vanilla Sauce,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,2,Asia-Reisbällchen,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,3,Asian Vegetables from the Wok,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,4,Asian rice pan,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,5,Beef Domoda - Beef Roulade,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,6,Beef Roulade,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,7,Beef sirloin steak,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,8,Beer Brewers Steak,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,9,Bratwurst Beef or Nuremberger Style,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,10,"Bulgur with carrots, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,11,Calamari Rings,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,12,Cannelloni,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,13,"Cauliflower-Potato-Curry, soup of the da",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,14,Cevapcici from the beef,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,15,Chicken leg,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,16,"Coconut-mushroom stew, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,17,"Couscous with Pumpkin, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,18,Diced Tofu China-Town,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,19,Dumplings filled with figs,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,20,Dumplings with ricotta-citrus filling,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,21,Filled bread dumpling,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,22,Green-Thai-Currynoodles/Casserole,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,23,Grilled Vegetables,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,24,Halloumi,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,25,Kale-Hemp-Balls,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,26,Kritharaki,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,27,"Levantine Bulgur, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,28,Mediteranean Tortellini al forno,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,29,"Mexican Rice Hot Pot , soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,30,Mini Spring Rolls with Vegetable-rice,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,31,"Moroccan lentil soup, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,32,Munich style Goulash / Turkey,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,33,Mushroom filled Ravioli,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,34,"Oriental Style Pan soy, soup of the da",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,35,Pasta Vegetable Bolognese,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,36,Pasta allarrabiata,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,37,Pasta bolognese,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,38,Pasta soya bolognese,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,39,Pasta with fried zucchini,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,40,"Pea Stew, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,41,Polack Filet  meunière/Fillet of Plaice,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,42,Pollack Fillet Florentine-style,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,43,Pork Loin Steak,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,44,"Potato goulash, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,45,Potatoes filled with herbal Cream Cheese,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,46,Pumpkin falafel with yoghurt dip,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,47,Quarter dug,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,48,Quinoa-kale-strudel,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,49,Red Beef Curry,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,50,Rendang - Beef Ragout,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,51,Roast Suckling Pig,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,52,Roasted Maultaschen (filled pasta square,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,53,Saltimbocca from Turkey,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,54,South Tyrolean Mezzelune,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,55,Spellt pancakes,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,56,Spicy Spanish Potato Tortilla,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,57,Steamed Noodles/Fried Apple,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,58,Strudel with leaf spinach,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,59,Stuffed Cabbage Rolls,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,60,Turkey Strips in a Cream Sauce/Chicken,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,61,Vegan Nasi Goreng with Soy Sprouts,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,62,Vegan Shakshuka with Couscous,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,63,Vegan tomato curry with falafel (,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,64,Vienna Style Pork Schnitzel,Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,65,"Wheat with Pumpkin, soup of the day",Stable v12 mapping from raw dish label.
+food_choice_detail_code,1104_beyer,66,sour cabbage-bacon lasagne,Stable v12 mapping from raw dish label.

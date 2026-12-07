@@ -1,0 +1,2 @@
+study_code,study,rows_added,country,main mapped variables,notes
+28,1104_beyer,29478,Germany,"experimental day, card/respondent ID, date, dish category/detail, counter, weight, derived CO2e, customer group, takeaway",Main-dish rows only; original day 9 excluded. Treatment fields blank because converted transaction time was flattened to 0.0.

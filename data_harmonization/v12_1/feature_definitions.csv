@@ -1,0 +1,57 @@
+feature,definition,type,non_missing_n,coverage,notes
+study_code,Numeric identifier of the source study.,categorical,240985,1,Interpret using Code_Definitions.
+country_code,"Country where the study/data collection was conducted, using ISO 3166-1 numeric codes.",categorical,234411,0.9727202937942195,Study-level feature; blank for Stillman because no single study country is defensibly stated.
+source_row,Row identifier within the original source table.,text/integer,240985,1,Provenance only.
+unit_type_code,Unit of analysis represented by the row.,categorical,240985,1,1=choice/transaction; 2=respondent; 3=aggregate site/day; 4=other.
+treatment_detail_code,Study-specific experimental condition.,categorical,211363,0.8770794862750794,Always interpret jointly with study_code.
+study_phase_code,Study-specific temporal/experimental phase.,categorical,194880,0.8086810382388946,See Code_Definitions.
+record_id,Original participant/transaction identifier where available.,text/numeric,231957,0.9625370873705832,Not globally unique without study_code.
+date_time,"Original date, time, week, or study-period identifier.",date/text,231787,0.9618316492727763,Source format retained where conversion was not defensible.
+meal_period_code,Meal period associated with the observation.,categorical,3031,0.01257754632031039,1=lunch; 2=dinner; 3=snack. Currently used for Guedes.
+intervention_active_code,Whether the intervention was active for that observation.,binary,211099,0.8759839824055439,0=not active; 1=active; blank=not time-resolved.
+treatment_group_code,Broad control/reference versus intervention assignment.,binary,211351,0.877029690644646,0=control/reference; 1=treatment/intervention.
+food_choice_code,Primary food choice mapped to the common food taxonomy.,categorical,202221,0.8391435151565451,1=beef/red meat; 2=pork; 3=poultry; 4=fish/seafood; 5=plant/vegetarian/vegan; 6=blend; 7=meat unspecified; 8=other.
+food_choice_detail_code,Study-specific detailed food category.,categorical,92331,0.3831400294624147,Interpret with study_code.
+currency_code,ISO 4217 numeric currency code for price_value.,categorical,160811,0.6673070938025188,"Includes 364=Iranian rial, 392=JPY, 826=GBP."
+price_value,Price/spend/cost value in the original study currency.,numeric,160811,0.6673070938025188,Use currency_code before cross-study comparison.
+origin_country_code,Respondent country of origin where collected.,categorical,131,0.0005436022988982717,ISO 3166-1 numeric codes; 999=other/unspecified.
+party_size,Travel/event party size.,numeric,127,0.0005270037554204618,Distinct from household_size.
+hotel_days,Number of days already spent in the hotel including survey day.,numeric,130,0.0005394526630288192,Antonschmidt.
+sustainable_food_attitude_mean,Mean across 20 sustainable-food attitude statements.,numeric,131,0.0005436022988982717,Antonschmidt; 1–7 scale; invalid/missing items excluded.
+communication_attention_mean,Mean attention to three communication tools.,numeric,66,0.0002738759673838621,Antonschmidt ex-post only; 1–4 scale.
+gender_code,Harmonized gender/sex category.,categorical,124911,0.5183351660891756,1=female; 2=male; 3=other/nonbinary; 4=prefer not to answer.
+location_code,Study-specific site/location/menu-route code.,categorical,141437,0.5869120484677469,Interpret with study_code.
+serving_station_code,Serving-station identifier within a study site.,categorical,29510,0.122455754507542,Currently used for Marcone.
+age_years,Age in years where exact age was available.,numeric,117427,0.4872792912421935,
+age_band_code,Age category where only age bands were available.,categorical,323,0.001340332385833143,Study-specific definitions in Code_Definitions.
+purchase_quantity_count,Number of purchased items/products.,numeric,137483,0.570504388239932,
+co2e_g,Environmental footprint expressed as grams CO2-equivalent.,numeric,120279,0.4991140527418719,Only populated where source units support this conversion.
+menu_options_count,Number of meal/menu options available.,numeric,81667,0.3388883125505737,
+sales_count,Number of sales/choices represented by an aggregate row.,numeric,81938,0.3400128638711953,Context remains study-specific.
+income_code,Household-income category.,categorical,80323,0.3333112019420296,Study-specific code definitions.
+household_size,Number of people in the household.,numeric,71835,0.2980890926821171,
+diet_code,Harmonized dietary-pattern category.,categorical,33603,0.1394402141212109,1=omnivore; 2=flexitarian; 3=pescatarian; 4=vegetarian; 5=vegan; 6=other.
+satisfaction_code,Numeric liking/satisfaction response.,ordinal,12146,0.05040147727036953,Use satisfaction_scale_max.
+satisfaction_scale_max,Maximum value of the satisfaction scale.,integer,12146,0.05040147727036953,
+hunger_scale_max,Maximum value of the hunger scale.,integer,4415,0.01832064236363259,
+hunger_value,Self-reported hunger score.,ordinal,4415,0.01832064236363259,
+portion_quantity_g,Chosen/served portion mass in grams.,numeric,34736,0.1441417515613005,
+food_choice_2_code,Secondary simultaneous food choice.,categorical,4597,0.01907587609187294,Uses the same broad taxonomy as food_choice_code.
+race_code,Single race category derived from source race indicators.,categorical,7774,0.03225926924912339,1=White; 2=Black; 3=Indigenous; 4=Asian; 5=Pacific Islander; 6=Other; 7=multiple races.
+hispanic_code,Hispanic/Latinx ethnicity indicator.,binary,3688,0.01530385708654066,Kept separate from race.
+consumption_g,Consumed food mass in grams.,numeric,801,0.003323858331431417,
+total_meat_weight_g,Total meat weight represented by an aggregate observation.,numeric,3550,0.01473120733655622,
+consumption_kcal,Consumed energy in kilocalories.,numeric,160,0.0006639417391123928,
+education_code,Education category.,categorical,9634,0.03997759196630496,Study-specific definitions.
+food_waste_g_per_person,Food/plate waste per person in grams.,numeric,47,0.0001950328858642654,
+food_waste_total_g,Total food/plate waste in grams.,numeric,47,0.0001950328858642654,
+participant_count,Number of people/meals represented by an aggregate observation.,numeric,236,0.0009793140651907794,
+customer_type_code,Customer/order type where recurring versus occasional customers are distinguished.,categorical,1737,0.007207917505238915,1083_Soregaroli: 1=regular/repeated customer; 2=occasional customer.
+carbon_label_selected_code,Whether the recorded order contains at least one carbon-labelled dish.,categorical,1737,0.007207917505238915,1083_Soregaroli: 0=no; 1=yes.
+online_order_code,Whether the order was placed online.,categorical,1737,0.007207917505238915,1083_Soregaroli: 0=no; 1=yes.
+carbon_intensity_gco2e_per_kg,Carbon intensity of a menu item in grams CO2e per kilogram of food.,numeric,266,0.001103803141274353,1051_lane; converted from source kg CO2e/kg.
+passenger_count,Number of ferry passengers/guests on the corresponding day.,numeric,266,0.001103803141274353,1051_lane exposure denominator; not an individual-participant count.
+source_file,Original source file.,text,240985,1,Provenance only.
+source_sheet,Original worksheet/table.,text,240985,1,Provenance only.
+customer_group_code,Customer group recorded at the dining facility.,categorical,29478,0.1223229661597195,"Beyer: 1=student, 2=faculty/staff, 3=guest."
+takeaway_code,Whether the purchased dish was recorded as takeaway/to-go.,categorical,29478,0.1223229661597195,"Beyer: 0=no, 1=yes."

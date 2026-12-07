@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+archives/
+inputs/
+output/
+*.xlsx
+*.zip

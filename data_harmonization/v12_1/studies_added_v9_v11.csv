@@ -1,0 +1,10 @@
+study_code,study,rows_added,country,main mapped variables,notes
+19,55_kaiser,336,Germany,"treatment, age, gender, receipts",Financial-reward study.
+20,99_reinders,1006,Netherlands,"treatment, food type, location, demographics, satisfaction",Menu-engineering dataset.
+21,100_reinders,1607,Netherlands,"four sub-studies, treatment, demographics, served/consumed grams",Duplicate second folder excluded.
+22,1024_reinders,1332,Netherlands,"five menu-default conditions, food category",Chef's-menu dataset.
+23,123_vanherpen,1167,Netherlands,"five doggy-bag experiments, demographics",Experiment identity retained.
+24,148_lange,741,Belgium,"four conditions, vegetarian choice, age, gender, meal period",IRR subset excluded.
+25,3_antonschmidt,131,Spain,"phase, age, gender, education, origin, party size, hotel days, attitude and attention means",65 ex-ante + 66 ex-post respondents.
+26,1051_lane,266,Sweden–Denmark ferry route,"phase/treatment, date, food category, item code, SEK price, portion weight, item CO2e, carbon intensity, daily sales, passenger count","19 items × 7 days × 2 weeks; reproduces paper totals of 2,795 vs 2,563 sales."
+27,1083_Soregaroli,1737,Italy,"phase/treatment, date, meal period, order size, customer type, carbon-labelled dish presence, online order","1,200 regular + 537 occasional orders, exactly matching the paper."

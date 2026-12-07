@@ -1,0 +1,29 @@
+study_code,study,country_code,country,evidence/source,confidence
+1,70_lohmann,826,United Kingdom,"Paper methods: five University of Cambridge college cafeterias, Cambridge, UK.",High
+2,1046_sasaki,392,Japan,Paper methods: household purchase panel in Japan.,High
+3,10_brunner,752,Sweden,"Paper methods: Chalmers University Johanneberg Campus, Gothenburg, Sweden.",High
+4,1013_lemken,276,Germany,Paper methods: authentic cafeteria setting in Germany.,High
+5,1053_stillman,,Unresolved,Five online experiments; paper does not establish one study country for the sampled populations.,Unresolved
+6,1096_berke,840,United States,Paper methods: field studies at a US academic institution.,High
+7,1004_zhang,840,United States,"Paper methods: six events across ASU, UCLA, UCSB and UT-Austin.",High
+8,93_plamondon,124,Canada,"Paper methods: Université Laval, Quebec City, Canada.",High
+9,1077_schaufele,380,Italy,"Paper methods: hotel in Selva Val Gardena, South Tyrol, Italy.",High
+10,1082_marcone,840,United States,"Paper methods: Florence Moore Dining Hall, Stanford University, California.",High
+11,1014_fatemi,364,Iran,Paper methods: campus canteen study in Iran.,High
+12,1085_guedes,620,Portugal,"Paper methods: university campus canteen in Lisbon metropolitan area, Portugal.",High
+13,112_soma,124,Canada,"Paper methods: Toronto household food-waste campaign study, Canada.",High
+14,145_reinholds,752,Sweden,Paper: MAX hamburger restaurants in Sweden.,High
+15,40_gravert,752,Sweden,"Paper methods: restaurant in Gothenburg, Sweden.",High
+16,1005_lohmann,826,United Kingdom,Paper/replication study: UK online food-delivery experiment.,High
+17,1028_dannenberg,276,Germany,"Paper/replication study: University of Kassel experiment, Germany.",High
+18,1070_taillie,840,United States,Paper methods: US adults in naturalistic online grocery experiment.,High
+19,55_kaiser,276,Germany,"Otto-von-Guericke University, Magdeburg, Germany.",High
+20,99_reinders,528,Netherlands,Dutch restaurant menu-engineering experiment.,High
+21,100_reinders,528,Netherlands,Four real-life out-of-home settings in the Netherlands.,High
+22,1024_reinders,528,Netherlands,Dutch chef's-menu default study.,High
+23,123_vanherpen,528,Netherlands,Doggy-bag experiments in Dutch settings.,High
+24,148_lange,56,Belgium,Pasta restaurant in a Belgian university town.,High
+25,3_antonschmidt,724,Spain,"Test hotel in Maspalomas, Gran Canaria, Spain.",High
+26,1051_lane,,Sweden–Denmark ferry route,"Paper methods: ferry between Helsingborg, Sweden and Helsingør, Denmark; no single-country code assigned.",High
+27,1083_Soregaroli,380,Italy,Paper methods: full-service restaurant located in northern Italy.,High
+28,1104_beyer,276,Germany,Paper/repository: field experiment with Studierendenwerk München Oberbayern in a large dining facility.,High
